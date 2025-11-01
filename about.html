@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="fr">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>À propos — Jessy Ngnambongo</title>
+		<script src="https://cdn.tailwindcss.com"></script>
+		<script>tailwind.config = { darkMode: 'class' };</script>
+		<link rel="stylesheet" href="assets/css/style.css">
+	</head>
+	<body>
+		<header class="site-header">
+			<div class="brand">
+				<img src="assets/images/logo.svg" alt="Logo Jessy" class="logo">
+				<div>
+					<h1>Jessy Ngnambongo</h1>
+					<p class="role">Développeur Web — Créateur d'expériences numériques</p>
+				</div>
+			</div>
+			<nav>
+				<a href="index.html">Accueil</a>
+				<a href="about.html">À propos</a>
+				<a href="index.html#projects">Projets</a>
+				<a href="contact.html">Contact</a>
+				<button id="theme-toggle" class="theme-toggle" aria-label="Basculer thème">🌗</button>
+			</nav>
+		</header>
+
+		<main class="content">
+			<h2>À propos</h2>
+
+			<section class="epate">
+				<h3>Épate-moi</h3>
+				<p>
+					Je m'appelle Jessy Ngnambongo. Passionné par le web depuis mes premières lignes de HTML, j'ai développé au fil des années une pratique pragmatique et créative du développement frontend et backend. J'aime transformer des idées floues en interfaces claires, rapides et agréables à utiliser.
+				</p>
+				<p>
+					Mon approche combine souci du détail, performance et accessibilité : je privilégie des expériences qui fonctionnent sur tous les appareils, qui respectent la confidentialité des utilisateurs et qui sont faciles à maintenir. J'ai travaillé sur des applications single-page, des sites vitrines optimisés pour le référencement et des prototypes interactifs pour des équipes produit.
+				</p>
+				<p>
+					J'apprécie tout particulièrement résoudre des problèmes où design et contraintes techniques se rencontrent — par exemple réduire le temps de chargement sans sacrifier l'interactivité, ou concevoir des interfaces complexes de façon simple. Si vous voulez me provoquer : proposez-moi un challenge d'optimisation ou une animation subtile mais performante — j'adore ça.
+				</p>
+			</section>
+
+			<section class="skills">
+				<h3>Compétences</h3>
+				<ul>
+					<li>HTML5, CSS3 (Flexbox, Grid), JavaScript moderne (ES6+)</li>
+					<li>Frameworks : React, Vue (expérience)</li>
+					<li>Node.js, Express pour backend léger et APIs</li>
+					<li>Accessibilité (WCAG), performance web, tests basiques</li>
+				</ul>
+			</section>
+		</main>
+
+		<footer class="site-footer">
+			<p>© <span id="year"></span> Jessy Ngnambongo.</p>
+		</footer>
+
+		<script src="assets/js/main.js"></script>
+	</body>
+</html>
+

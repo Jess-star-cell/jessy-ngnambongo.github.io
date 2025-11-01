@@ -1,0 +1,20 @@
+{
+  "name": "jessy-ngnambongo-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portfolio professionnel de développement web",
+  "author": {
+    "name": "Jessy Ngnambongo",
+    "email": "onlinebaruck@outlook.com",
+    "url": "https://jessy-ngnambongo.github.io"
+  },
+  "homepage": "https://jessy-ngnambongo.github.io",
+  "scripts": {
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist",
+    "build": "echo No build step required for static files"
+  },
+  "devDependencies": {
+    "gh-pages": "^6.0.0"
+  }
+}

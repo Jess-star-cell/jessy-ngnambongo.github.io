@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jessy Ngnambongo - Développeur Frontend</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/css/styles.css">
+</head>
+<body class="bg-black">
+    <!-- Écran de chargement -->
+    <div id="loading" class="loading-screen">
+        <div class="text-center">
+            <div class="loader mb-4"></div>
+            <p class="text-gray-400"></p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 nav-glow">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <a href="#" class="text-2xl font-bold gradient-text">JessyDev</a>
+                
+                <div class="hidden md:flex space-x-8">
+                    <a href="#accueil" class="text-gray-300 hover:text-white font-medium transition">Accueil</a>
+                    <a href="#apropos" class="text-gray-300 hover:text-white font-medium transition">À propos</a>
+                    <a href="#competences" class="text-gray-300 hover:text-white font-medium transition">Compétences</a>
+                    <a href="#projets" class="text-gray-300 hover:text-white font-medium transition">Projets</a>
+                    <a href="#contact" class="text-gray-300 hover:text-white font-medium transition">Contact</a>
+                </div>
+
+                <button class="md:hidden text-gray-300">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="min-h-screen flex items-center pt-20 dark-gradient">
+        <div class="container mx-auto px-6 py-20">
+            <div class="flex flex-col md:flex-row items-center justify-between">
+                <div class="md:w-1/2">
+                    <h1 class="text-5xl md:text-7xl font-bold mb-6">
+                        Bonjour, je suis <span class="gradient-text">Jessy</span>
+                    </h1>
+                    <p class="text-xl md:text-2xl mb-8 text-gray-300">
+                        Développeur Frontend passionné par la création d'interfaces modernes et performantes.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#projets" class="cyber-button">
+                            <i class="fas fa-rocket mr-2"></i>Voir mes projets
+                        </a>
+                        <a href="#contact" class="border-2 border-indigo-600 text-indigo-400 px-8 py-3 rounded-lg font-semibold hover:bg-indigo-600 hover:text-white transition">
+                            Me contacter
+                        </a>
+                    </div>
+                </div>
+                <div class="md:w-1/2 mt-10 md:mt-0 flex justify-center">
+                    <div class="relative">
+                        <div class="cyber-card p-6 floating">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=200&q=85" 
+                                 alt="Ton Prénom" 
+                                 width="200" 
+                                 height="200"
+                                 class="profile-image"
+                                 loading="eager">
+                        </div>
+                        <div class="absolute -top-4 -right-4 bg-green-500 text-gray-900 px-4 py-2 rounded-full font-bold animate-pulse">
+                            Disponible
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- À propos -->
+    <section id="apropos" class="py-20 bg-black">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16 section-title">À propos de moi</h2>
+            
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/3">
+                    <div class="cyber-card p-8">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=192&q=85" 
+                             alt="Ton Prénom" 
+                             width="192"
+                             height="192"
+                             class="w-48 h-48 mx-auto rounded-full object-cover mb-6 border-4 border-indigo-500"
+                             loading="lazy">
+                        <h3 class="text-2xl font-bold text-center text-white">Jessy Ngnambongo</h3>
+                        <p class="text-center text-gray-400 mt-2">Développeur Frontend</p>
+                    </div>
+                </div>
+                
+                <div class="md:w-2/3">
+                    <p class="text-lg text-gray-300 mb-6">
+                        Passionné par le développement web depuis 2 ans, je me spécialise dans la création d'interfaces utilisateur modernes et responsives. 
+                        Mon expertise principale se situe dans le développement frontend avec HTML, CSS et JavaScript.
+                    </p>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+                        <div class="flex items-center space-x-3">
+                            <i class="fas fa-map-marker-alt text-indigo-400"></i>
+                            <span class="text-gray-300">Congo</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <i class="fas fa-laptop-code text-indigo-400"></i>
+                            <span class="text-gray-300">Développeur Frontend</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <i class="fas fa-heart text-indigo-400"></i>
+                            <span class="text-gray-300">HTML, CSS, JavaScript</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <i class="fas fa-language text-indigo-400"></i>
+                            <span class="text-gray-300">Français, Anglais</span>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-8">
+                        <a href="#" class="cyber-button inline-flex items-center space-x-2">
+                            <i class="fas fa-download"></i>
+                            <span>Télécharger mon CV</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Compétences RÉELLES -->
+    <section id="competences" class="py-20 dark-gradient">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16 section-title">Mes Compétences</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Frontend -->
+                <div class="cyber-card p-6">
+                    <div class="text-center mb-6">
+                        <i class="fas fa-palette text-4xl text-indigo-400 mb-3"></i>
+                        <h3 class="text-xl font-bold text-white">Frontend</h3>
+                    </div>
+                    <div class="space-y-4">
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-300">HTML5</span>
+                                <span class="text-indigo-400 font-bold">95%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="95"></div>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-300">CSS3</span>
+                                <span class="text-indigo-400 font-bold">65%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="65"></div>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-300">JavaScript</span>
+                                <span class="text-indigo-400 font-bold">70%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="70"></div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-300">Tailwind CSS</span>
+                                <span class="text-indigo-400 font-bold">75%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="75"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Backend & Bases de données -->
+                <div class="cyber-card p-6">
+                    <div class="text-center mb-6">
+                        <i class="fas fa-database text-4xl text-green-400 mb-3"></i>
+                        <h3 class="text-xl font-bold text-white">Backend & BD</h3>
+                    </div>
+                    <div class="space-y-4">
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-300">Node.js</span>
+                                <span class="text-green-400 font-bold">60%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="60"></div>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-300">Firebase</span>
+                                <span class="text-green-400 font-bold">70%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="70"></div>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-300">MySQL</span>
+                                <span class="text-green-400 font-bold">55%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="55"></div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <div class="flex justify-between mb-2">
+                                <span class="text-gray-300">PHP</span>
+                                <span class="text-green-400 font-bold">50%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="50"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Outils -->
+                <div class="cyber-card p-6">
+                    <div class="text-center mb-6">
+                        <i class="fas fa-tools text-4xl text-yellow-400 mb-3"></i>
+                        <h3 class="text-xl font-bold text-white">Outils</h3>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-green-400"></i>
+                            <span class="text-gray-300">Git & GitHub</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-green-400"></i>
+                            <span class="text-gray-300">VS Code</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-green-400"></i>
+                            <span class="text-gray-300">Figma (notions)</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-green-400"></i>
+                            <span class="text-gray-300">Photoshop</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check text-green-400"></i>
+                            <span class="text-gray-300">Terminal</span>
+                        </div>
+                    </div>
+
+                    <div class="mt-6">
+                        <h4 class="font-bold text-gray-300 mb-3">En apprentissage :</h4>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-gray-700 text-gray-300 px-3 py-1 rounded-full text-sm">React</span>
+                            <span class="bg-gray-700 text-gray-300 px-3 py-1 rounded-full text-sm">TypeScript</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projets -->
+    <section id="projets" class="py-20 bg-black">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16 section-title">Mes Projets</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Réseau Social -->
+                <div class="cyber-card p-6 project-card">
+                    <div class="relative overflow-hidden rounded-lg mb-4">
+                        <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                             srcset="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80 400w,
+                                     https://images.unsplash.com/photo-1461749280684-dccba630e2f6?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80 800w"
+                             sizes="(max-width: 768px) 100vw, 400px"
+                             width="400"
+                             height="200"
+                             alt="Réseau Social" 
+                             class="project-image"
+                             loading="lazy">
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">Réseau Social</h3>
+                    <p class="text-gray-300 mb-4">
+                        Application web de réseau social avec système d'amis, publications et messagerie. Développé avec Firebase pour l'authentification et la base de données.
+                    </p>
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="bg-indigo-500/20 text-indigo-300 px-3 py-1 rounded-full text-sm">HTML/CSS</span>
+                        <span class="bg-indigo-500/20 text-indigo-300 px-3 py-1 rounded-full text-sm">JavaScript</span>
+                        <span class="bg-indigo-500/20 text-indigo-300 px-3 py-1 rounded-full text-sm">Firebase</span>
+                        <span class="bg-indigo-500/20 text-indigo-300 px-3 py-1 rounded-full text-sm">Node.js</span>
+                    </div>
+                    <div class="flex space-x-3">
+                        <button class="cyber-button flex-1 text-center justify-center opacity-50 cursor-not-allowed" disabled>
+                            Projet perdu
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Portfolio -->
+                <div class="cyber-card p-6 project-card">
+                    <div class="relative overflow-hidden rounded-lg mb-4">
+                        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                             srcset="https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80 400w,
+                                     https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80 800w"
+                             sizes="(max-width: 768px) 100vw, 400px"
+                             width="400"
+                             height="200"
+                             alt="Portfolio" 
+                             class="project-image"
+                             loading="lazy">
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">Portfolio Actuel</h3>
+                    <p class="text-gray-300 mb-4">
+                        Site portfolio moderne et responsive développé avec HTML, Tailwind CSS et JavaScript. Design sombre avec animations fluides.
+                    </p>
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="bg-green-500/20 text-green-300 px-3 py-1 rounded-full text-sm">HTML5</span>
+                        <span class="bg-green-500/20 text-green-300 px-3 py-1 rounded-full text-sm">Tailwind CSS</span>
+                        <span class="bg-green-500/20 text-green-300 px-3 py-1 rounded-full text-sm">JavaScript</span>
+                        <span class="bg-green-500/20 text-green-300 px-3 py-1 rounded-full text-sm">Responsive</span>
+                    </div>
+                    <div class="flex space-x-3">
+                        <button class="cyber-button flex-1 text-center justify-center">
+                            Voir le site
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Projet à venir -->
+                <div class="cyber-card p-6 project-card">
+                    <div class="relative overflow-hidden rounded-lg mb-4">
+                        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" 
+                             srcset="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80 400w,
+                                     https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80 800w"
+                             sizes="(max-width: 768px) 100vw, 400px"
+                             width="400"
+                             height="200"
+                             alt="E-commerce" 
+                             class="project-image"
+                             loading="lazy">
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">Application E-commerce</h3>
+                    <p class="text-gray-300 mb-4">
+                        Prochain projet en cours de développement : plateforme e-commerce avec panier, paiement et gestion des produits.
+                    </p>
+                    <div class="flex flex-wrap gap-2 mb-4">
+                        <span class="bg-yellow-500/20 text-yellow-300 px-3 py-1 rounded-full text-sm">React</span>
+                        <span class="bg-yellow-500/20 text-yellow-300 px-3 py-1 rounded-full text-sm">Firebase</span>
+                        <span class="bg-yellow-500/20 text-yellow-300 px-3 py-1 rounded-full text-sm">Stripe</span>
+                    </div>
+                    <div class="flex space-x-3">
+                        <button class="cyber-button flex-1 text-center justify-center opacity-50 cursor-not-allowed" disabled>
+                            Bientôt disponible
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Collaboration -->
+                <div class="cyber-card p-6 project-card border-2 border-dashed border-indigo-400/30 text-center flex flex-col justify-center items-center">
+                    <i class="fas fa-plus-circle text-indigo-400 text-5xl mb-4"></i>
+                    <h3 class="text-xl font-bold text-white mb-2">Votre Projet ?</h3>
+                    <p class="text-gray-300 mb-4">
+                        Vous avez un projet en tête ? Travaillons ensemble pour le concrétiser !
+                    </p>
+                    <a href="#contact" class="cyber-button">
+                        Discutons-en !
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-20 dark-gradient">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16 section-title">Contactez-moi</h2>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <!-- Informations -->
+                <div>
+                    <h3 class="text-2xl font-bold text-white mb-6">Parlons de votre projet</h3>
+                    <p class="text-gray-400 mb-8">
+                        Que vous ayez un site web à créer ou simplement envie de discuter développement, je serais ravi d'échanger avec vous !
+                    </p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 bg-indigo-600 rounded-full flex items-center justify-center">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <p class="text-gray-400">Email</p>
+                                <p class="font-semibold text-white">onlinebaruck@outlook.com</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 bg-green-600 rounded-full flex items-center justify-center">
+                                <i class="fab fa-whatsapp"></i>
+                            </div>
+                            <div>
+                                <p class="text-gray-400">Téléphone</p>
+                                <p class="font-semibold text-white">+242 04 479 38 00</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="flex space-x-4 mt-8">
+                        <a href="#" class="w-12 h-12 bg-gray-800 rounded-full flex items-center justify-center hover:bg-indigo-600 transition">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="#" class="w-12 h-12 bg-gray-800 rounded-full flex items-center justify-center hover:bg-blue-500 transition">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="w-12 h-12 bg-gray-800 rounded-full flex items-center justify-center hover:bg-blue-700 transition">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Formulaire -->
+                <div class="cyber-card p-8">
+                    <form id="contact-form" class="space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label for="name" class="block text-gray-400 mb-2">Nom</label>
+                                <input type="text" id="name" name="name" class="contact-input w-full" required>
+                            </div>
+                            <div>
+                                <label for="email" class="block text-gray-400 mb-2">Email</label>
+                                <input type="email" id="email" name="email" class="contact-input w-full" required>
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <label for="subject" class="block text-gray-400 mb-2">Sujet</label>
+                            <input type="text" id="subject" name="subject" class="contact-input w-full" required>
+                        </div>
+                        
+                        <div>
+                            <label for="message" class="block text-gray-400 mb-2">Message</label>
+                            <textarea id="message" name="message" rows="5" class="contact-input w-full" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="cyber-button w-full">
+                            Envoyer le message
+                        </button>
+                    </form>
+                    <!-- Message de notification -->
+                    <div id="notification" class="mt-4 p-4 rounded-lg text-center hidden">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 bg-black border-t border-gray-800">
+        <div class="container mx-auto px-6 text-center">
+            <p class="text-gray-400">&copy; 2023 Jessy. Développé avec passion.</p>
+        </div>
+    </footer>
+
+    <script src="/assets/js/main.js"></script>
+</body>
+</html>
